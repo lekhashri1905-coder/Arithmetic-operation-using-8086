@@ -4,7 +4,7 @@
 
 ## AIM
 
-To write and execute Assembly Language Programs to perform arithmetic operations for the 8086 microprocessor.
+To write and execute Assembly Language Programs to perform arithmetic operations for the 8086 microprocessor. 
 
 ---
 
